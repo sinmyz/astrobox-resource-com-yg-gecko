@@ -2,16 +2,16 @@
   "item": {
     "id": "com.yg.gecko",
     "restype": "quick_app",
-    "name": "gecko",
-    "description": "壁虎 GECKO 是一款给手表和手环做的攀爬躲避游戏\n\n角色贴在左侧或右侧墙上，按住屏幕蓄力，松手向对侧弹跳。蓄力越久，飞得越远、爬得越高；空中还能再点一次做后空翻，多争取一段上升距离。\n\n路上有三种尖刺：固定贴墙的、沿墙上下滑动的、悬在走廊中间的。撞上就结束。沿途的金币可以顺手吃掉，一个加五分。\n\n站在墙上不动不会一直安全：停一会儿就会慢慢往下滑，所以得一直往上爬。\n\n画面全部由代码实时绘制：橙黄的天空、两侧的绿植和木柱、草皮平台、白色小绵羊角色。",
+    "name": "Gecko",
+    "description": "壁虎 GECKO 是一款给手表和手环做的攀爬躲避游。\n\n角色贴在左侧或右侧墙上，按住屏幕蓄力，松手向对侧弹跳。蓄力越久，飞得越远、爬得越高；空中还能再点一次做后空翻，多争取一段上升距离。\n\n路上有三种尖刺：固定贴墙的、沿墙上下滑动的、悬在走廊中间的。撞上就结束。沿途的金币可以顺手吃掉，一个加五分。\n\n站在墙上不动不会一直安全：停一会儿就会慢慢往下滑，所以得一直往上爬。",
     "preview": [
-      "media/4520.png",
-      "media/4519.png",
-      "media/4521.png",
-      "media/4565.png"
+      "media/5340.jpg",
+      "media/5338.jpg",
+      "media/5339.jpg",
+      "media/5344.png"
     ],
-    "icon": "media/4522.png",
-    "cover": "media/4601.jpg",
+    "icon": "media/4486.png",
+    "cover": "media/5358.jpg",
     "author": [
       {
         "name": "sinmy",
@@ -21,10 +21,15 @@
   },
   "links": [],
   "downloads": {
+    "xmrw6": {
+      "version": "2.0.0",
+      "file_name": "downloads/gecko-rw6.rpk",
+      "versionCode": 100
+    },
     "xmws3": {
-      "version": "1.2.13",
-      "file_name": "downloads/gecko.release.rpk",
-      "versionCode": 14
+      "version": "2.0.0",
+      "file_name": "downloads/gecko-s3.rpk",
+      "versionCode": 100
     }
   },
   "ext": {
