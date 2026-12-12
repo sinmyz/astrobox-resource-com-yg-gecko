@@ -21,24 +21,9 @@
   },
   "links": [],
   "downloads": {
-    "xmrw6": {
+    "xmb9": {
       "version": "2.0.0",
-      "file_name": "downloads/gecko-rw6.rpk",
-      "versionCode": 100
-    },
-    "xmws3": {
-      "version": "2.0.0",
-      "file_name": "downloads/gecko-s3.rpk",
-      "versionCode": 100
-    },
-    "xmrw5": {
-      "version": "2.0.0",
-      "file_name": "downloads/com.yg.gecko-rw5.rpk",
-      "versionCode": 100
-    },
-    "xmws4": {
-      "version": "2.0.0",
-      "file_name": "downloads/com.yg.gecko-s4.rpk",
+      "file_name": "downloads/com.yg.gecko-band9.rpk",
       "versionCode": 100
     },
     "xmb10": {
@@ -46,13 +31,21 @@
       "file_name": "downloads/com.yg.gecko-band10.rpk",
       "versionCode": 100
     },
-    "xmb9": {
+    "xmrw5": {
       "version": "2.0.0",
-      "file_name": "downloads/com.yg.gecko-band9.rpk",
+      "file_name": "downloads/com.yg.gecko-rw5.rpk",
+      "versionCode": 100
+    },
+    "xmws5": {
+      "version": "2.0.0",
+      "file_name": "downloads/com.yg.gecko-s5.rpk",
+      "versionCode": 100
+    },
+    "xmws4": {
+      "version": "2.0.0",
+      "file_name": "downloads/com.yg.gecko-s4.rpk",
       "versionCode": 100
     }
   },
-  "ext": {
-    "enableAstroBoxCreatorFeatures": true
-  }
+  "ext": {}
 }
