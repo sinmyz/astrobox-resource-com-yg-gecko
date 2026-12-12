@@ -93,11 +93,6 @@
     }
   },
   "ext": {
-    "forceUpdate": {
-      "version": "2.0.0",
-      "strategy": "prompt",
-      "reason": "更改了图标，修复已知问题"
-    },
     "enableAstroBoxCreatorFeatures": true
   }
 }
