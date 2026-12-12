@@ -5,12 +5,12 @@
     "name": "Gecko",
     "description": "壁虎 GECKO 是一款给手表和手环做的攀爬躲避游。\n\n角色贴在左侧或右侧墙上，按住屏幕蓄力，松手向对侧弹跳。蓄力越久，飞得越远、爬得越高；空中还能再点一次做后空翻，多争取一段上升距离。\n\n路上有三种尖刺：固定贴墙的、沿墙上下滑动的、悬在走廊中间的。撞上就结束。沿途的金币可以顺手吃掉，一个加五分。\n\n站在墙上不动不会一直安全：停一会儿就会慢慢往下滑，所以得一直往上爬。",
     "preview": [
-      "media/5503.png",
+      "media/5384.jpg",
       "media/5502.png",
       "media/5504.png",
       "media/5344.png"
     ],
-    "icon": "media/4486.png",
+    "icon": "media/5608.png",
     "cover": "media/5391.webp",
     "author": [
       {
@@ -45,7 +45,59 @@
       "version": "2.0.0",
       "file_name": "downloads/com.yg.gecko-s4.rpk",
       "versionCode": 100
+    },
+    "xmrw5xring": {
+      "version": "2.0.0",
+      "file_name": "downloads/com.yg.gecko-rw5-esim-432x514-v2.0.0.rpk",
+      "versionCode": 100
+    },
+    "xmrw6": {
+      "version": "2.0.0",
+      "file_name": "downloads/com.yg.gecko-rw6-432x514-v2.0.0.rpk",
+      "versionCode": 100
+    },
+    "xmb10nfc": {
+      "version": "2.0.0",
+      "file_name": "downloads/com.yg.gecko-band10-nfc-212x520-v2.0.0.rpk",
+      "versionCode": 100
+    },
+    "xmb10p": {
+      "version": "2.0.0",
+      "file_name": "downloads/com.yg.gecko-band10-pro-480x336-v2.0.0.rpk",
+      "versionCode": 100
+    },
+    "xmb11": {
+      "version": "2.0.0",
+      "file_name": "downloads/gecko-band11.rpk",
+      "versionCode": 100
+    },
+    "xmb11nfc": {
+      "version": "2.0.0",
+      "file_name": "downloads/gecko-band11.rpk",
+      "versionCode": 100
+    },
+    "xmb9p": {
+      "version": "2.0.0",
+      "file_name": "downloads/gecko-band9p.rpk",
+      "versionCode": 100
+    },
+    "xmws3": {
+      "version": "2.0.0",
+      "file_name": "downloads/com.yg.gecko-s3-466x466-v2.0.0.rpk",
+      "versionCode": 100
+    },
+    "xmws4xring": {
+      "version": "2.0.0",
+      "file_name": "downloads/com.yg.gecko-s4-15th-466x466-v2.0.0.rpk",
+      "versionCode": 100
     }
   },
-  "ext": {}
+  "ext": {
+    "forceUpdate": {
+      "version": "2.0.0",
+      "strategy": "prompt",
+      "reason": "更改了图标，修复已知问题"
+    },
+    "enableAstroBoxCreatorFeatures": true
+  }
 }
