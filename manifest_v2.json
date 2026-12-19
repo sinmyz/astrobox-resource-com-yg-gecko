@@ -3,18 +3,20 @@
     "id": "com.yg.gecko",
     "restype": "quick_app",
     "name": "Gecko",
-    "description": "壁虎 GECKO 是一款给手表和手环做的攀爬躲避游。\n\n角色贴在左侧或右侧墙上，按住屏幕蓄力，松手向对侧弹跳。蓄力越久，飞得越远、爬得越高；空中还能再点一次做后空翻，多争取一段上升距离。\n\n路上有三种尖刺：固定贴墙的、沿墙上下滑动的、悬在走廊中间的。撞上就结束。沿途的金币可以顺手吃掉，一个加五分。\n\n站在墙上不动不会一直安全：停一会儿就会慢慢往下滑，所以得一直往上爬。\n\n\n2.1.6更新日志：\n1.增加商城功能\n2.商城增加商品护盾，可免除一次致命攻击\n3.优化主菜单，增加商城按钮，增加设置界面\n4.增加震动功能\n5.增加空中后空翻动作\n6.增加死亡复活功能\n7.优化死亡界面\n8.优化ui\n9.新增历史分数计数\n10.修复无法退出问题\n11.修复已知问题\n\n绑定爱发电购买后自动激活，无法激活请联系作者（不一定及时回复）",
+    "description": "壁虎 GECKO 是一款给手表和手环做的攀爬躲避游。\n\n角色贴在左侧或右侧墙上，按住屏幕蓄力，松手向对侧弹跳。蓄力越久，飞得越远、爬得越高；空中还能再点一次做后空翻，多争取一段上升距离。\n\n路上有三种尖刺：固定贴墙的、沿墙上下滑动的、悬在走廊中间的。撞上就结束。沿途的金币可以顺手吃掉，一个加五分。\n\n站在墙上不动不会一直安全：停一会儿就会慢慢往下滑，所以得一直往上爬。\n\n\n\n2.8.3更新日志\n1.商城增加火箭，可以跳过前500分\n2.冬日焕新：主题增加冬日圣诞，图标，设计风格焕新\n3.优化主菜单ui\n4.优化主菜单背景\n5.增加皮肤，主题功能\n6.优化游戏性能\n7.增加新的障碍物，激光\n8.增加关卡模式\n9.修复已知问题，加量不减流\n\n\n2.1.6更新日志：\n1.增加商城功能\n2.商城增加商品护盾，可免除一次致命攻击\n3.优化主菜单，增加商城按钮，增加设置界面\n4.增加震动功能\n5.增加空中后空翻动作\n6.增加死亡复活功能\n7.优化死亡界面\n8.优化ui\n9.新增历史分数计数\n10.修复无法退出问题\n11.修复已知问题\n\n绑定爱发电购买后自动激活，无法激活请联系作者（不一定及时回复）",
     "preview": [
-      "media/6020.jpg",
-      "media/6017.jpg",
-      "media/6015.jpg",
-      "media/6016.jpg",
-      "media/6018.jpg",
-      "media/6019.jpg",
+      "media/6418.jpg",
+      "media/6414.jpg",
+      "media/6412.jpg",
+      "media/6413.jpg",
+      "media/6419.jpg",
+      "media/6417.jpg",
+      "media/6415.jpg",
+      "media/6416.jpg",
       "media/5344.png"
     ],
-    "icon": "media/5608.png",
-    "cover": "media/5391.webp",
+    "icon": "media/6409.png",
+    "cover": "media/6423.png",
     "author": [
       {
         "name": "sinmy",
@@ -31,82 +33,87 @@
   ],
   "downloads": {
     "xmb9": {
-      "version": "2.1.6",
-      "file_name": "downloads/com.yg.gecko-band9-192x490-v2.1.6.rpk",
-      "versionCode": 116
+      "version": "2.8.3",
+      "file_name": "downloads/gecko-band9-v2.8.3.rpk",
+      "versionCode": 149
     },
     "xmb10": {
-      "version": "2.1.6",
-      "file_name": "downloads/com.yg.gecko-band10-212x520-v2.1.6.rpk",
-      "versionCode": 116
+      "version": "2.8.3",
+      "file_name": "downloads/gecko-band10-v2.8.3.rpk",
+      "versionCode": 149
     },
     "xmrw5": {
-      "version": "2.1.6",
-      "file_name": "downloads/com.yg.gecko-rw5-432x514-v2.1.6.rpk",
-      "versionCode": 116
+      "version": "2.8.3",
+      "file_name": "downloads/gecko-rw5-v2.8.3.rpk",
+      "versionCode": 149
     },
     "xmws5": {
-      "version": "2.1.6",
-      "file_name": "downloads/com.yg.gecko-s5-480x480-v2.1.6.rpk",
-      "versionCode": 116
+      "version": "2.8.3",
+      "file_name": "downloads/gecko-s5-v2.8.3.rpk",
+      "versionCode": 149
     },
     "xmws4": {
-      "version": "2.1.6",
-      "file_name": "downloads/com.yg.gecko-s4-466x466-v2.1.6.rpk",
-      "versionCode": 116
+      "version": "2.8.3",
+      "file_name": "downloads/gecko-s4-v2.8.3.rpk",
+      "versionCode": 149
     },
     "xmrw5xring": {
-      "version": "2.1.6",
-      "file_name": "downloads/com.yg.gecko-rw5-esim-432x514-v2.1.6.rpk",
-      "versionCode": 116
+      "version": "2.8.3",
+      "file_name": "downloads/gecko-rw5esim-v2.8.3.rpk",
+      "versionCode": 149
     },
     "xmrw6": {
-      "version": "2.1.6",
-      "file_name": "downloads/com.yg.gecko-rw6-432x514-v2.1.6.rpk",
-      "versionCode": 116
+      "version": "2.8.3",
+      "file_name": "downloads/gecko-rw6-v2.8.3.rpk",
+      "versionCode": 149
     },
     "xmb10nfc": {
-      "version": "2.1.6",
-      "file_name": "downloads/com.yg.gecko-band10-nfc-212x520-v2.1.6.rpk",
-      "versionCode": 116
+      "version": "2.8.3",
+      "file_name": "downloads/gecko-band10nfc-v2.8.3.rpk",
+      "versionCode": 149
     },
     "xmb10p": {
-      "version": "2.1.6",
-      "file_name": "downloads/com.yg.gecko-band10-pro-480x336-v2.1.6.rpk",
-      "versionCode": 116
+      "version": "2.8.3",
+      "file_name": "downloads/gecko-band10pro-v2.8.3.rpk",
+      "versionCode": 149
     },
     "xmb11": {
-      "version": "2.1.6",
-      "file_name": "downloads/com.yg.gecko-band11-212x520-v2.1.6.rpk",
-      "versionCode": 116
+      "version": "2.8.3",
+      "file_name": "downloads/gecko-band11-v2.8.3.rpk",
+      "versionCode": 149
     },
     "xmb11nfc": {
-      "version": "2.0.0",
-      "file_name": "downloads/gecko-band11.rpk",
-      "versionCode": 100
+      "version": "2.8.3",
+      "file_name": "downloads/gecko-band11nfc-v2.8.3.rpk",
+      "versionCode": 149
     },
     "xmb9p": {
-      "version": "2.1.6",
-      "file_name": "downloads/com.yg.gecko-band9p-336x480-v2.1.6.rpk",
-      "versionCode": 116
+      "version": "2.8.3",
+      "file_name": "downloads/gecko-band9p-v2.8.3.rpk",
+      "versionCode": 149
     },
     "xmws3": {
-      "version": "2.1.6",
-      "file_name": "downloads/com.yg.gecko-s3-466x466-v2.1.6.rpk",
-      "versionCode": 116
+      "version": "2.8.3",
+      "file_name": "downloads/gecko-s3-v2.8.3.rpk",
+      "versionCode": 149
     },
     "xmws4xring": {
-      "version": "2.1.6",
-      "file_name": "downloads/com.yg.gecko-s4-15th-466x466-v2.1.6.rpk",
-      "versionCode": 116
+      "version": "2.8.3",
+      "file_name": "downloads/gecko-s4anniv-v2.8.3.rpk",
+      "versionCode": 149
+    },
+    "xmws541": {
+      "version": "2.8.3",
+      "file_name": "downloads/gecko-s5mini-v2.8.3.rpk",
+      "versionCode": 149
+    },
+    "xmws441": {
+      "version": "2.8.3",
+      "file_name": "downloads/gecko-s4mini-v2.8.3.rpk",
+      "versionCode": 149
     }
   },
   "ext": {
-    "forceUpdate": {
-      "version": "2.1.6",
-      "strategy": "prompt",
-      "reason": "修复了部分设备无法退出的bug"
-    },
     "enableAstroBoxCreatorFeatures": true
   }
 }
